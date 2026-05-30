@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod *)",
+      "Bash(GOPROXY=https://goproxy.cn,direct go mod tidy)",
+      "Bash(GOPROXY=https://goproxy.cn,direct go build -ldflags=\"-s -w -H windowsgui\" -o panel.exe .)",
+      "Bash(go build *)"
+    ]
+  }
+}

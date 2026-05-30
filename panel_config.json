@@ -1,0 +1,19 @@
+{
+  "x": 1338,
+  "y": 187,
+  "notes": "123\n",
+  "locked": false,
+  "settings": {
+    "bg_r": 15,
+    "bg_g": 32,
+    "bg_b": 22,
+    "bg_alpha": 255,
+    "corner_radius": 12,
+    "show_cpu": true,
+    "show_memory": true,
+    "show_gpu": true,
+    "show_network": true,
+    "show_top_procs": true,
+    "show_notes": false
+  }
+}
